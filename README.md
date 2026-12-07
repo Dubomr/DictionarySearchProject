@@ -1,9 +1,19 @@
 # 📘 DictionarySearch
 
+> Developed jointly by [@ertanturk](https://github.com/ertanturk) and [@Dubomr](https://github.com/Dubomr); we designed and implemented all components together.
+
 **DictionarySearch** is a **Data Structures and Algorithms (DSA) term project** implemented in **Java**.
 
 The project explores how different **data structures** and **search algorithms** impact performance when searching for words in a large dictionary dataset.
 All core data structures are implemented **from scratch**, without using Java's built-in collection framework (`java.util`), as required by the course.
+
+---
+
+## 🖼️ Screenshots
+
+| Word found (hash-based search) | Misspelled word with suggestions |
+| --- | --- |
+| ![Search result for "ocean"](docs/screenshot_ocean.png) | ![Suggestions for "oceen"](docs/screenshot_suggest.png) |
 
 ---
 
@@ -164,7 +174,7 @@ All implementations use **Java Generics** to ensure type safety.
 ## 📂 Dataset
 
 - **File:** `dict.csv`
-- **Size:** 41,307 English words
+- **Size:** 42,052 entries (41,307 unique English words; some words have more than one definition)
 - **Format:**
 
 ```csv
@@ -292,7 +302,7 @@ DictionarySearch/
 ├── report/
 │   └── report.pdf         # Project report
 ├── data/
-│   ├── dict.csv                              # 40,000+ word-definition pairs
+│   ├── dict.csv                              # 42,052 word-definition pairs
 │   └── testWords.txt                         # Test words for experiments
 ├── fonts/
 │   ├── GeistMono-Regular.ttf                 # Custom UI font
